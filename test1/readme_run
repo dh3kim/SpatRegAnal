@@ -1,0 +1,1 @@
+gfortran -o SemGM.out -I/gpfs/home/dokim/LAPACK95/lapack95_modules/ SemGM.f95 /gpfs/home/dokim/LAPACK95/lapack95.a /gpfs/home/dokim/lapack-3.3.1/lapack.a /gpfs/home/dokim/lapack-3.3.1/tmglib.a /gpfs/home/dokim/lapack-3.3.1/blas.a
