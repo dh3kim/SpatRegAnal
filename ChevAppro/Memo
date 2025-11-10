@@ -1,0 +1,11 @@
+Get the log of the Jacobian for this value of rho
+Chebyshev Approximation Method
+-> to calculate the log determinant
+
+input: one data file 
+
+output: weight matrix(??)
+
+lu decomposition (included)
+
+
